@@ -1,0 +1,8 @@
+const express = require('express');
+const app = express();
+app.use(express.json());
+
+app.get('/ping', (req, res) => res.json({ message: 'poooong' }));
+
+app.listen(3000, () => console.log('API Node.js running on port 3000'));
+
